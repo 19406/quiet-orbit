@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "file_search_store": "fileSearchStores/quietorbitteststore-isudj607efgr",
+  "articles": {
+    "58353855836307": {
+      "title": "How to Use Trash to Restore Deleted Content",
+      "url": "https://support.optisigns.com/hc/en-us/articles/58353855836307-How-to-Use-Trash-to-Restore-Deleted-Content",
+      "updated_at": "2026-12-11T18:06:45Z",
+      "content_sha256": "401441aa90f53aa6eb9fc2a38bbc53239d630a7a63904acb48ffa37772cb4042",
+      "markdown_file": "how-to-use-trash-to-restore-deleted-content-58353855836307.md",
+      "gemini_document_name": "fileSearchStores/quietorbitteststore-isudj607efgr/documents/howtousetrashtorestoredelet-udvrkktwsph2",
+      "status": "completed",
+      "synced_at": "2026-12-24T16:26:52.046593+00:00"
+    },
+    "58092679349907": {
+      "title": "How to Use the 25Live App",
+      "url": "https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App",
+      "updated_at": "2026-12-09T18:21:27Z",
+      "content_sha256": "af8b05eca7e6785a7660ced6aea2bb6863f14f31c0ce3b1578facbd988d44188",
+      "markdown_file": "how-to-use-the-25live-app-58092679349907.md",
+      "gemini_document_name": "fileSearchStores/quietorbitteststore-isudj607efgr/documents/howtousethe25liveapp5809267-epyvhqj0jnur",
+      "status": "completed",
+      "synced_at": "2026-12-24T16:26:53.181194+00:00"
+    },
+    "57946980891027": {
+      "title": "OptiSigns Meeting Viewer for Zoom",
+      "url": "https://support.optisigns.com/hc/en-us/articles/57946980891027-OptiSigns-Meeting-Viewer-for-Zoom",
+      "updated_at": "2026-11-30T17:51:01Z",
+      "content_sha256": "5b6004fd16da7e945445ce01b1b48160a124ee37eaaefed865f9b86026df8560",
+      "markdown_file": "optisigns-meeting-viewer-for-zoom-57946980891027.md",
+      "gemini_document_name": "fileSearchStores/quietorbitteststore-isudj607efgr/documents/optisignsmeetingviewerforzo-692m9fksgwjx",
+      "status": "completed",
+      "synced_at": "2026-12-24T16:27:02.562998+00:00"
+    }
+  },
+  "pending": {}
+}
